@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+  background-color: #000000;
+
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+
+display: flex;
+width: 640px;
+justify-content: flex-end;
+align-items: center;
+gap: 20px;
+
+width: 58px;
+height: 24px;
+flex-shrink: 0;
+
+color: #FFF;
+
+font-family: Futura;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 24px; /* 120% */
+
+width: 62px;
+height: 24px;
+flex-shrink: 0;
+
+color: #FFF;
+
+font-family: Futura;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 24px; /* 120% */
+
+width: 71px;
+height: 24px;
+flex-shrink: 0;
+
+color: #FFF;
+
+font-family: Futura;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 24px; /* 120% */
+}
+
+.logo {
+color: #000;
+
+font-family: Inter;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 150% */
+width: 180px;
+height: 80px;
+flex-shrink: 0;
+
+background: #D9D9D9;
+
+display: flex;
+padding: 10px 10px;
+justify-content: space-around;
+align-items: center;
+align-content: space-around;
+
+
+height: 140px; /* 好きな高さに調整して */
+background-image: url("images/チェンソーマン.png"); /* ← ここに写真のパス */
+background-size: cover;  /* 画像をいい感じに拡大 */
+background-position: center; /* 中央に配置 */
+background-repeat: no-repeat;
+border-radius: 10px; /* あれば */
+}
+
+.mainvisual {
+display: flex;
+height: 810px;
+padding: 0 357px 0 356px;
+justify-content: center;
+align-items: center;
+
+background: #262626;
+
+color: #44ff00;
+
+text-align: center;
+font-family: "Bebas Neue", sans-serif;
+font-size: 128px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+
+height: 100vh; /* 画面いっぱい */
+background-image: url('images/IMG_0523.jpeg'); /* ←好きな画像に変更 */
+background-size: cover; /* 画像を全体にフィット */
+background-position: center; /* 中央に配置 */
+background-repeat: no-repeat;
+
+font-family: "Bebas Neue", sans-serif;
+font-size: 10vw;
+font-weight: 400;
+color: #7CFF4A; /* ネオングリーン */
+
+  text-shadow:
+    0 0 5px  #7CFF4A,
+    0 0 10px #7CFF4A,
+    0 0 20px #7CFF4A,
+    0 0 40px #7CFF4A,
+    0 0 80px #39FF14;
+
+animation: glow 1.5s ease-in-out infinite alternate;
+
+}
+
+@keyframes glow {
+  from {
+    text-shadow:
+      0 0 5px  #ff00dd,
+      0 0 10px #ff00ff,
+      0 0 20px #ff00dd;
+  }
+  to {
+    text-shadow:
+      0 0 10px  #7CFF4A,
+      0 0 20px  #ff04f2,
+      0 0 40px #39FF14,
+      0 0 80px #f200d6;
+  }
+}
+.About {
+display: flex;
+padding: 0px 249px 0px 280px;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 63px;
+
+background: #1B1B1B;
+
+color: #FFF;
+
+text-align: center;
+
+font-size: 48px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+
+.About img{
+
+width: 320px;
+height: 320px;
+
+border-radius: 160px;
+background: #000;
+}
+
+.Works{
+color: #FFF;
+text-align: center;
+font-size: 48px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+
+height: 1005px;
+
+background: #000;
+}
+
+.Works img {
+width: 370px;
+height: 280px;
+flex-shrink: 0;
+
+background: #FFF;
+}
+
+
+.Contact {
+height: 400px;
+
+background: #1C1C1C;
+
+color: #FFF;
+
+text-align: center;
+font-size: 30px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+justify-content: center;
+}
+
+footer {
+
+display: flex;
+height: 100px;
+padding: 10px;
+justify-content: space-between;
+align-items: center;
+align-content: space-between;
+
+background: #000;
+
+color: #FFF;
+
+font-family: Futura;
+font-size: 16px;
+font-style: normal;
+font-weight: 500;
+line-height: 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
